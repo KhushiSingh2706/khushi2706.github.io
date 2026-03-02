@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience - Khushi Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(3, 3, 43);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(5, 5, 84);
+        }
+
+        nav ul {
+            display: flex;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(173, 100, 241);
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .experienceSection {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 20px;
+        }
+
+        .experienceSection h1 {
+            font-size: 2.5rem;
+            color: rgb(173, 100, 241);
+            margin-bottom: 50px;
+        }
+
+        .timeline {
+            border-left: 3px solid rgb(173, 100, 241);
+            padding-left: 40px;
+        }
+
+        .expCard {
+            background: rgb(5, 5, 84);
+            padding: 25px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .expCard::before {
+            content: "";
+            width: 15px;
+            height: 15px;
+            background: rgb(173, 100, 241);
+            border-radius: 50%;
+            position: absolute;
+            left: -49px;
+            top: 30px;
+        }
+
+        .expCard h3 {
+            color: rgb(173, 100, 241);
+            margin-bottom: 5px;
+        }
+
+        .expCard h4 {
+            margin-bottom: 10px;
+        }
+
+        .expCard p {
+            line-height: 1.6;
+        }
+
+        .expCard:hover {
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left">Khushi</div>
+            <div class="right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Project</a></li>
+                    <li><a href="certificate.html">Certificate</a></li>
+                     <li><a href="khushi_resumee.pdf" download> Resume</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="experienceSection">
+
+        <h1>My Experience</h1>
+
+        <div class="timeline">
+
+            <div class="expCard">
+                <h3>Fresher Developer</h3>
+                <h4>Self Learning | 2024 - Present</h4>
+                <p>
+                    Currently learning Web Development technologies including HTML, CSS,
+                    JavaScript, PHP, and Java. Building real projects to improve practical skills.
+                </p>
+            </div>
+
+            <div class="expCard">
+                <h3>Academic Projects</h3>
+                <h4>College Projects</h4>
+                <p>
+                    Developed multiple academic projects such as:
+                    Portfolio Website, Event Registration System,
+                    and Symfony-based Admin Dashboard.
+                </p>
+            </div>
+
+            <div class="expCard">
+                <h3>Software Development Intern</h3>
+                <h4>Central Coalfields Limited (CCL)- Ranchi, Jharkhand</h4>
+                <h4><i>Duration: [Feb 2025- March 2025] </i></h4>
+                <p>
+                <ul>
+                    <li> Developed a Java-based ATM Interface System simulating banking operations.</li>
+
+                    <li> Implemented features like balance check, withdrawal, deposit, and PIN verification.</li>
+
+                    <li> Used Object-Oriented Programming concepts to structure the application.</li>
+
+                    <li> Gained hands-on experience in Java programming and problem solving.</li>
+                </ul>
+                </p>
+            </div>
+
+            <div class="expCard">
+                <h3>Web Development Intern</h3>
+                <h4>CMPDI (Central Mine Planning & Design Institute) — Ranchi, Jharkhand</h4>
+                <h4><i>Duration: [June 2025 - July 2025] </i></h4>
+                <p>
+                <ul>
+                    <li>Built a Drilling Performance Management System using Symfony framework.</li>
+
+                    <li>Designed forms for drilling data entry and database storage using PostgreSQL.</li>
+
+                    <li>Implemented dashboards for displaying drilling statistics and reports.</li>
+
+                    <li>Learned MVC architecture, backend development, and database integration.</li>
+                </ul>
+                </p>
+            </div>
+
+            <div class="expCard">
+                <h3>Education</h3>
+                <h4>Graduate | Ranchi University</h4>
+                <p>
+                    Completed graduation with focus on Computer Application subjects
+                    like Programming, Database Systems, and Software Engineering.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications - Khushi Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(3, 3, 43);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(5, 5, 84);
+        }
+
+        nav ul {
+            display: flex;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(173, 100, 241);
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .certSection {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 20px;
+        }
+
+        .certSection h1 {
+            font-size: 2.5rem;
+            color: rgb(173, 100, 241);
+            margin-bottom: 40px;
+        }
+
+        .certGrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .certCard {
+            background: rgb(5, 5, 84);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .certCard h3 {
+            color: rgb(173, 100, 241);
+            margin-bottom: 10px;
+        }
+
+        .certCard p {
+            margin-bottom: 15px;
+        }
+
+        .certCard a {
+            display: inline-block;
+            padding: 8px 15px;
+            background: rgb(173, 100, 241);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .certCard:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left">Khushi</div>
+            <div class="right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Project</a></li>
+                    <li><a href="certificate.html">Certificate</a></li>
+                     <!-- Resume Link -->
+                    <li>
+                        <a href="khushi_resumee.pdf" download>
+                            Resume
+                        </a>
+                    </li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="certSection">
+
+        <h1>My Certifications</h1>
+
+        <div class="certGrid">
+
+            <div class="certCard">
+                <h3>CCL Training Certificate</h3>
+                <p>Central Coalfields Limited</p>
+                <p>Completed training related to IT and office systems.</p>
+                <a href="ccl.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certCard">
+                <h3>CMPDI Certification</h3>
+                <p>Central Mine Planning & Design Institute</p>
+                <p>Participated in technical training and industrial exposure.</p>
+                <a href="cmpdi.jpeg">View Certificate</a>
+            </div>
+
+            <div class="certCard">
+                <h3>Women & AI Program</h3>
+                <p>Certificate of Participation</p>
+                <p>Participated in AI awareness and technology learning program.</p>
+                <a href="women ai.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
